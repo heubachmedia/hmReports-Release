@@ -120,7 +120,7 @@
 					"width": 400,
 					"height": 569,
 					"sizingY": "grow",
-					"dataSourceTypeHint": "number",
+					"dataSourceTypeHint": "object",
 					"detailForm": "hmReports_Palette",
 					"focusable": false,
 					"doubleClickInRowAction": "editSubrecord",
@@ -128,7 +128,8 @@
 					"printFrame": "variable",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"dataSource": "Form:C1466.palette"
 				},
 				"reparea": {
 					"type": "plugin",
@@ -225,5 +226,9 @@
 			"Ebene 8": {},
 			"Ebene 9": {}
 		}
+	},
+	"$4d": {
+		"version": "1",
+		"kind": "form"
 	}
 }

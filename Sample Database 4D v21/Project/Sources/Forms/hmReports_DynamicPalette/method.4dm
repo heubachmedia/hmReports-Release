@@ -6,7 +6,7 @@ Case of
 		
 		$vl_area:=OBJECT Get pointer:C1124(Object named:K67:5; "reparea")->
 		
-		Form:C1466.palette.paletteUpdate()
+		Form:C1466.palette:=cs:C1710.hmReportsPalette.Palette.new($vl_area; "palette")
 		Form:C1466.palette_visible:=True:C214
 		OBJECT SET TITLE:C194(*; "palette_hide_button"; "Hide Palette")
 		
