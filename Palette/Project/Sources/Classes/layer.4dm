@@ -34,7 +34,13 @@ Class constructor($vl_area : Integer; $vl_id : Integer)
 	hmRep_GET LAYER PROPERTY($vl_area; $vl_id; hmRep_lprop_LockObjects; $vl_prop_long; $vt_prop_text)
 	This:C1470.locked:=$vl_prop_long=1
 	
-	If ($vl_current_layer=$vl_id)
+	This:C1470.updateName($vl_current_layer)
+	
+Function updateName($vl_current_layer : Integer)
+	
+	This:C1470.name:=This:C1470.realName
+	
+	If ($vl_current_layer=This:C1470.id)
 		
 		If (Length:C16(This:C1470.name)>0)
 			This:C1470.name:=This:C1470.name+" "

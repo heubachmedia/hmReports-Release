@@ -1,6 +1,6 @@
-C_TEXT:C284($vt_text)
-C_LONGINT:C283($i)
-C_POINTER:C301($vp_tt_resnames; $vp_tt_de; $vp_tt_en; $vp_tt_fr; $vp_tt_es; $vp_tt_ja)
+var $vt_text : Text
+var $i : Integer
+var $vp_tt_resnames; $vp_tt_de; $vp_tt_en; $vp_tt_fr; $vp_tt_es; $vp_tt_ja : Pointer
 
 If (Form event code:C388=On After Edit:K2:43)
 	

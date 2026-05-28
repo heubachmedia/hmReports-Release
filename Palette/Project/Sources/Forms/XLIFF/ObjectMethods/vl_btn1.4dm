@@ -1,4 +1,4 @@
-C_POINTER:C301($vp_tt_resnames; $vp_tt_de; $vp_tt_en; $vp_tt_fr; $vp_tt_es; $vp_tt_ja)
+var $vp_tt_resnames; $vp_tt_de; $vp_tt_en; $vp_tt_fr; $vp_tt_es; $vp_tt_ja : Pointer
 
 If (Form event code:C388=On Clicked:K2:4)
 	

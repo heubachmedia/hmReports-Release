@@ -238,7 +238,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			QFKP/5kE8zpTlGujPQq62XX++lU=
+			SqtesSU4awS1MTMaPq1J6ZJLod4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -277,7 +277,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			f0dplsGEvtUARd4pBwEcJETfJZdtbM61HSsO79dZ1hQ=
+			FS/25ehxImGCYF4zzQiKknHYQyumFf84mKMNNeG+1aQ=
 			</data>
 		</dict>
 		<key>Resources/Images/library/OSX - Abbrechen.pict</key>
@@ -673,7 +673,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			233u9YhQ2y3x5H16jiMqKYsx6tP+/hTMQYsdo932Fd0=
+			5SKXdLhMvGzBSCFWKh+dXr4/5hXQIeXAdkdsiZCF7Ds=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -709,7 +709,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			Y5UqA7XO/eSfQ/C/CKtMphvxazY=
+			joaPGsK7RLQDsrwo4G4GSFirY4Y=
 			</data>
 			<key>requirement</key>
 			<string>identifier "hmReports_Palette.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "7N95FV2T96"</string>

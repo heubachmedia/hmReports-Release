@@ -683,6 +683,17 @@
 			],
 			"Summary": ""
 		},
+		"updateName()": {
+			"Syntax": "**.updateName**( *vl_current_layer* : Integer )",
+			"Params": [
+				[
+					"vl_current_layer",
+					"Integer",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
 		"color": {
 			"Syntax": "color : Integer"
 		},

@@ -1,5 +1,5 @@
-C_POINTER:C301($vp_tt_resnames)
-C_LONGINT:C283($vl_size)
+var $vp_tt_resnames : Pointer
+var $vl_size : Integer
 
 If (Form event code:C388=On Clicked:K2:4)
 	
