@@ -1,10 +1,10 @@
 ## Version 21.0 (January 2026)
 * Scripts: Support of the var-keyword
-* The following commands now support scripts as Objects: [Executer/hmX_Execute.md], [Executer/hmX_AddMethodToContext], [Executer/hmX_Detokenize.md], [Executer/hmX_DetokenizeInContext.md], [Executer/hmX_DetokenizeToArrays.md], [Scripting/hmRep_Detokenize.md]
-* New command to tokenize code into an object: [Execute/hmX_TokenizeToObject.md]
+* The following commands now support scripts as Objects: [hmX_Execute](Executer/hmX_Execute.md), [hmX_AddMethodToContext](Executer/hmX_AddMethodToContext), [hmX_Detokenize](Executer/hmX_Detokenize.md), [hmX_DetokenizeInContext](Executer/hmX_DetokenizeInContext.md), [hmX_DetokenizeToArrays](Executer/hmX_DetokenizeToArrays.md), [hmRep_Detokenize](Scripting/hmRep_Detokenize.md)
+* New command to tokenize code into an object: [hmX_TokenizeToObject](Execute/hmX_TokenizeToObject.md)
 * SVG-Import class now available in the sample project
 * Removed Area property *hmRep_prop_SVGrootFolder*
-* The command [Reports/hmRep_BLOB TO REPORT] was changed. The *type* parameter was removed.
+* The command [hmRep_BLOB TO REPORT](Reports/hmRep_BlobToReport.md) was changed. The *type* parameter was removed.
 * The command [hmRep_ENCRYPT PDF](PDFTools/hmRep_EncryptPDF.md) has now a 4th parameter for the password to open the PDF
 
 ## Version 20.0 (July 2023)

@@ -14,21 +14,22 @@ You should set all styles and not only a few of them. Only in this case, the syn
 
 The following token types are supported:
 
-*1 = Plain text
-*2 = 4D Commands
-*3 = Keywords
-*4 = Tables
-*5 = Fields
-*6 = Methods
-*7 = Local variables
-*8 = Process variables
-*9 = Interprocess variables
-*10 = Parameters
-*11 = Constants
-*12 = Plugins
-*13 = Comments
-*14 = Errors
-*15 = SQL
+* 1 = Plain text
+* 2 = 4D Commands
+* 3 = Keywords
+* 4 = Tables
+* 5 = Fields
+* 6 = Methods
+* 7 = Local variables
+* 8 = Process variables
+* 9 = Interprocess variables
+* 10 = Parameters
+* 11 = Constants
+* 12 = Plugins
+* 13 = Comments
+* 14 = Errors
+* 15 = SQL
+* 16 = Background color
 
 ### Example
 The following example sets a color and a font style for methods in the script editor (Red,bold and italic):
