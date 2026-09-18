@@ -4,34 +4,6 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>Resources/Images/library/OSX - Abbrechen.pict</key>
-		<data>
-		+zqL+UDPxKzM+a8Ox65rJauSjfo=
-		</data>
-		<key>Resources/Images/library/OSX - Datensatz Löschen.pict</key>
-		<data>
-		WGLGev3WNZ6BD9XqmIyof0AOI+E=
-		</data>
-		<key>Resources/Images/library/OSX - Erster Datensatz.pict</key>
-		<data>
-		eQZuq6p9kUo/IxynM/yxOxzbOy8=
-		</data>
-		<key>Resources/Images/library/OSX - Letzter Datensatz.pict</key>
-		<data>
-		vc8LIYoiE8Pa3XXSC7QtomRRk7g=
-		</data>
-		<key>Resources/Images/library/OSX - Nächster Datensatz.pict</key>
-		<data>
-		3hdL2AE9arPD4xTkVrhsvX2yM6M=
-		</data>
-		<key>Resources/Images/library/OSX - OK.pict</key>
-		<data>
-		9jaLOS0CTw36TzM4PD/iuuX2iWs=
-		</data>
-		<key>Resources/Images/library/OSX - Vorheriger Datensatz.pict</key>
-		<data>
-		LY/UedisiaGKCWU0t7Vv3lirqzU=
-		</data>
 		<key>Resources/Pictures/Field_1.png</key>
 		<data>
 		Xdham7YBdO9hHz9pu3JwI3RxzwA=
@@ -277,56 +249,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FS/25ehxImGCYF4zzQiKknHYQyumFf84mKMNNeG+1aQ=
-			</data>
-		</dict>
-		<key>Resources/Images/library/OSX - Abbrechen.pict</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			DLLpHYvm/gmrVOy0TXxsG9uy/vSHVXuZ0QXQP70ID/k=
-			</data>
-		</dict>
-		<key>Resources/Images/library/OSX - Datensatz Löschen.pict</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			8w8cKSKLMzjEwtzQkOCsVgR+yKDYqPWTrGjD0Z3acv8=
-			</data>
-		</dict>
-		<key>Resources/Images/library/OSX - Erster Datensatz.pict</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			DOEv4TWnLltu+LvKE9jRBGEPwGqs8qwI3NIFN2p/5yk=
-			</data>
-		</dict>
-		<key>Resources/Images/library/OSX - Letzter Datensatz.pict</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			pWE+xkiYngML13TAqGMYQDE8AR4deKrv8oW7eADf77M=
-			</data>
-		</dict>
-		<key>Resources/Images/library/OSX - Nächster Datensatz.pict</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			bInOMh9TYmGB8Mhl48UwPKOWxlOEtYfEncnpggViJ6w=
-			</data>
-		</dict>
-		<key>Resources/Images/library/OSX - OK.pict</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			AnXVAxOSe3koWAGafExZNysPZ+v3l0BCzGNQjR/xWuI=
-			</data>
-		</dict>
-		<key>Resources/Images/library/OSX - Vorheriger Datensatz.pict</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/7k3aefxNdLnJWxilkQyyw5pkS1Kf0zx7o941xMve3s=
+			82bU4mtJFBlIbmNaCJWxCqwUeVUJx1ZZsK8XEdIpr5A=
 			</data>
 		</dict>
 		<key>Resources/Pictures/Field_1.png</key>
@@ -709,7 +632,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			joaPGsK7RLQDsrwo4G4GSFirY4Y=
+			pkOh24pCLKgzBrxfANk/oAL0zR0=
 			</data>
 			<key>requirement</key>
 			<string>identifier "hmReports_Palette.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "7N95FV2T96"</string>

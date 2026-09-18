@@ -1,16 +1,15 @@
 //%attributes = {"preemptive":"capable"}
 var $i; $vl_version; $vl_style; $vl_typ; $vl_alpha; $vl_red; $vl_green; $vl_blue; $vl_color : Integer
-var $vt_dom; $vt_folder; $vt_path; $vt_name; $vt_element; $vt_bold; $vt_italic; $vt_underline : Text
-
-$vt_folder:=Get 4D folder:C485(Active 4D Folder:K5:10)
+var $vt_dom; $vt_name; $vt_element; $vt_bold; $vt_italic; $vt_underline : Text
+var $vo_file : 4D:C1709.File
 
 $vl_version:=UT_Get4DMainVersion
 
-$vt_path:=$vt_folder+"4D Preferences v"+String:C10($vl_version)+".4DPreferences"
+$vo_file:=Folder:C1567(fk editor theme folder:K87:23).parent.file("4D Preferences v"+String:C10($vl_version)+".4DPreferences")
 
-If (Test path name:C476($vt_path)=Is a document:K24:1)
+If ($vo_file.exists)
 	
-	$vt_dom:=DOM Parse XML source:C719($vt_path)
+	$vt_dom:=DOM Parse XML source:C719($vo_file.platformPath)
 	
 	If (OK=1)
 		
@@ -21,9 +20,9 @@ If (Test path name:C476($vt_path)=Is a document:K24:1)
 			
 			DOM CLOSE XML:C722($vt_dom)
 			
-			$vt_path:=Get 4D folder:C485(Current resources folder:K5:16)+"Default_Language.XML"
+			$vo_file:=Folder:C1567(fk resources folder:K87:11).file("Default_Language.xml")
 			
-			$vt_dom:=DOM Parse XML source:C719($vt_path)
+			$vt_dom:=DOM Parse XML source:C719($vo_file.platformPath)
 			
 			ARRAY TEXT:C222($tt_elements; 0)
 			$vt_element:=DOM Find XML element:C864($vt_dom; "preferences/com.4d/method_editor/syntax_style[1]/syntax"; $tt_elements)

@@ -1,5 +1,4 @@
 var $vt_path : Text
-var $vx_blob : Blob
 var $vl_area : Integer
 
 If (Form event code:C388=On Clicked:K2:4)
